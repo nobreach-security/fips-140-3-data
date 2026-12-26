@@ -6,9 +6,9 @@
   "name": "NoBreach Security",
   "url": "https://www.nobreachsecurity.com/"
  },
- "description": "As of 9 December 2026, NIST's Modules In Process list showed 174 FIPS 140-3 modules with a stage (186 listed in total), and 226 more were under test at laboratories. The median module had been in its current stage for 34 days, and one in ten for more than 156 days. The largest group, 69 modules, was in review, and 38% of all modules in process were waiting on their laboratory.",
- "dataDate": "2026-12-09",
- "fetchedAt": "2026-12-09T22:56:14Z",
+ "description": "As of 26 December 2026, NIST's Modules In Process list showed 167 FIPS 140-3 modules with a stage (182 listed in total), and 225 more were under test at laboratories. The median module had been in its current stage for 32 days, and one in ten for more than 153 days. The largest group, 73 modules, was in comment resolution at the laboratory, and 49% of all modules in process were waiting on their laboratory.",
+ "dataDate": "2026-12-26",
+ "fetchedAt": "2026-12-26T19:50:09Z",
  "maxAgeDays": 4,
  "sample": false,
  "use": "Aggregates computed by the publisher from the public sources listed. Quote them with the data date and a link to the page. The sources keep their own terms.",
@@ -54,23 +54,23 @@
   {
    "id": "in-process",
    "label": "Modules in process at the CMVP",
-   "value": 174
+   "value": 167
   },
   {
    "id": "under-test",
    "label": "Under test at laboratories",
-   "value": 226
+   "value": 225
   },
   {
    "id": "median-wait",
    "label": "Median time in the current stage",
-   "value": 34,
+   "value": 32,
    "unit": "days"
   },
   {
    "id": "on-the-lab",
    "label": "Waiting on the laboratory",
-   "value": 66
+   "value": 82
   }
  ],
  "tables": [
@@ -110,65 +110,65 @@
    "rows": [
     {
      "stage": "Under test at a laboratory",
-     "modules": 226,
-     "median": 352,
-     "p75": 608,
-     "p90": 789,
-     "longest": 1006,
+     "modules": 225,
+     "median": 344,
+     "p75": 619,
+     "p90": 784,
+     "longest": 1023,
      "next": "Laboratory testing"
     },
     {
      "stage": "Pending resubmission",
-     "modules": 14,
-     "median": 92,
-     "p75": 189,
-     "p90": 225,
-     "longest": 373,
+     "modules": 9,
+     "median": 44,
+     "p75": 172,
+     "p90": 243,
+     "longest": 390,
      "next": "The laboratory"
     },
     {
      "stage": "Pending review",
-     "modules": 15,
-     "median": 7,
-     "p75": 185,
-     "p90": 370,
-     "longest": 488,
+     "modules": 14,
+     "median": 17,
+     "p75": 285,
+     "p90": 389,
+     "longest": 505,
      "next": "The CMVP"
     },
     {
      "stage": "In review",
-     "modules": 69,
-     "median": 41,
-     "p75": 64,
-     "p90": 89,
-     "longest": 132,
+     "modules": 46,
+     "median": 42,
+     "p75": 76,
+     "p90": 107,
+     "longest": 142,
      "next": "The CMVP"
     },
     {
      "stage": "Comment resolution, laboratory",
-     "modules": 52,
-     "median": 29,
-     "p75": 65,
-     "p90": 180,
-     "longest": 314,
+     "modules": 73,
+     "median": 15,
+     "p75": 47,
+     "p90": 173,
+     "longest": 240,
      "next": "The laboratory"
     },
     {
      "stage": "Comment resolution, CMVP",
-     "modules": 22,
-     "median": 19,
-     "p75": 59,
-     "p90": 76,
-     "longest": 77,
+     "modules": 24,
+     "median": 12,
+     "p75": 69,
+     "p90": 93,
+     "longest": 94,
      "next": "The CMVP"
     },
     {
      "stage": "Finalization",
-     "modules": 2,
-     "median": 17,
-     "p75": 19,
-     "p90": 19,
-     "longest": 20,
+     "modules": 1,
+     "median": 8,
+     "p75": 8,
+     "p90": 8,
+     "longest": 8,
      "next": "The CMVP and the laboratory"
     }
    ]
@@ -189,27 +189,27 @@
    "rows": [
     {
      "range": "0 to 6 days",
-     "modules": 25
+     "modules": 20
     },
     {
      "range": "7 to 13 days",
-     "modules": 12
+     "modules": 41
     },
     {
      "range": "14 to 29 days",
-     "modules": 46
+     "modules": 21
     },
     {
      "range": "30 to 59 days",
-     "modules": 37
+     "modules": 39
     },
     {
      "range": "60 to 89 days",
-     "modules": 24
+     "modules": 14
     },
     {
      "range": "90 to 119 days",
-     "modules": 5
+     "modules": 11
     },
     {
      "range": "120 to 179 days",
@@ -217,15 +217,15 @@
     },
     {
      "range": "180 to 269 days",
-     "modules": 10
+     "modules": 7
     },
     {
      "range": "270 to 364 days",
-     "modules": 3
+     "modules": 0
     },
     {
      "range": "365 days or more",
-     "modules": 3
+     "modules": 5
     }
    ]
   },
@@ -245,15 +245,15 @@
    "rows": [
     {
      "range": "0 to 29 days",
-     "modules": 13
+     "modules": 10
     },
     {
      "range": "30 to 89 days",
-     "modules": 17
+     "modules": 25
     },
     {
      "range": "90 to 179 days",
-     "modules": 36
+     "modules": 33
     },
     {
      "range": "180 to 269 days",
@@ -261,15 +261,15 @@
     },
     {
      "range": "270 to 364 days",
-     "modules": 27
+     "modules": 21
     },
     {
      "range": "365 to 539 days",
-     "modules": 38
+     "modules": 44
     },
     {
      "range": "540 to 729 days",
-     "modules": 37
+     "modules": 34
     },
     {
      "range": "730 days or more",
@@ -305,17 +305,17 @@
    "rows": [
     {
      "list": "Modules In Process",
-     "updated": "2026-12-09",
-     "shown": 174,
-     "hidden": 12,
-     "total": 186
+     "updated": "2026-12-26",
+     "shown": 167,
+     "hidden": 15,
+     "total": 182
     },
     {
      "list": "Implementation Under Test",
-     "updated": "2026-12-09",
-     "shown": 226,
+     "updated": "2026-12-26",
+     "shown": 225,
      "hidden": 0,
-     "total": 226
+     "total": 225
     }
    ]
   }

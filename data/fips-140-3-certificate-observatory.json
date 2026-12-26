@@ -6,9 +6,9 @@
   "name": "NoBreach Security",
   "url": "https://www.nobreachsecurity.com/"
  },
- "description": "As of 9 December 2026, NIST's validated modules list held 776 active FIPS 140-3 certificates, and 501 certificates carry a validation date in the 12 months to the end of Nov 2026, about 41.8 a month. 9% of active certificates are at overall level 3 or 4, and the most common level is level 1, with 563 certificates. With 186 modules on NIST's Modules In Process list, the queue holds about 4.5 months of certificates at the pace of the last 12 months. That pace is up 181% on the 12 months before, when 178 certificates were validated.",
- "dataDate": "2026-12-09",
- "fetchedAt": "2026-12-09T23:12:13Z",
+ "description": "As of 26 December 2026, NIST's validated modules list held 791 active FIPS 140-3 certificates, and 501 certificates carry a validation date in the 12 months to the end of Nov 2026, about 41.8 a month. 9% of active certificates are at overall level 3 or 4, and the most common level is level 1, with 573 certificates. With 182 modules on NIST's Modules In Process list, the queue holds about 4.4 months of certificates at the pace of the last 12 months. That pace is up 181% on the 12 months before, when 178 certificates were validated.",
+ "dataDate": "2026-12-26",
+ "fetchedAt": "2026-12-26T19:50:03Z",
  "maxAgeDays": 8,
  "sample": false,
  "use": "Aggregates computed by the publisher from the public sources listed. Quote them with the data date and a link to the page. The sources keep their own terms.",
@@ -97,7 +97,7 @@
   {
    "id": "active",
    "label": "Active FIPS 140-3 certificates",
-   "value": 776
+   "value": 791
   },
   {
    "id": "issued-12",
@@ -107,7 +107,7 @@
   {
    "id": "queue-months",
    "label": "Queue at the current pace",
-   "value": 4.5,
+   "value": 4.4,
    "unit": "months"
   },
   {
@@ -181,10 +181,10 @@
     {
      "quarter": "2024 Q4",
      "total": 96,
-     "l1": 41,
-     "l2": 16,
+     "l1": 40,
+     "l2": 13,
      "l34": 11,
-     "hist": 28,
+     "hist": 32,
      "few": 0
     },
     {
@@ -252,10 +252,10 @@
     },
     {
      "quarter": "2026 Q4 (partial)",
-     "total": 74,
-     "l1": 55,
-     "l2": 11,
-     "l34": 8,
+     "total": 93,
+     "l1": 66,
+     "l2": 18,
+     "l34": 9,
      "hist": 0,
      "few": 0
     }
@@ -481,10 +481,10 @@
     },
     {
      "year": "2024",
-     "active": 113,
+     "active": 109,
      "fifth": "2029",
-     "software": 39,
-     "hardware": 57,
+     "software": 38,
+     "hardware": 54,
      "firmware": 7,
      "hybrid": 10,
      "few": 0
@@ -501,12 +501,12 @@
     },
     {
      "year": "2026",
-     "active": 490,
+     "active": 509,
      "fifth": "2031",
-     "software": 254,
-     "hardware": 182,
+     "software": 261,
+     "hardware": 193,
      "firmware": 15,
-     "hybrid": 39,
+     "hybrid": 40,
      "few": 0
     }
    ]
@@ -527,7 +527,7 @@
    "rows": [
     {
      "measure": "Active FIPS 140-3 certificates",
-     "value": 776
+     "value": 791
     },
     {
      "measure": "Validated in the last 12 whole months",
@@ -539,15 +539,15 @@
     },
     {
      "measure": "Modules in process (NIST total)",
-     "value": 186
+     "value": 182
     },
     {
      "measure": "Months of queue at that pace",
-     "value": 4.5
+     "value": 4.4
     },
     {
      "measure": "Active at levels 3 and 4",
-     "value": 67
+     "value": 68
     }
    ]
   }

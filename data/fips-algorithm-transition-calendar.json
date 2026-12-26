@@ -8,7 +8,7 @@
  },
  "description": "As of 9 December 2026, NIST documents give 18 dated transitions that touch the cryptography of a FIPS 140-3 module: 16 final and 2 still in a draft, 8 of them already in effect. The next date is 1 January 2027: noise sources tested across operating conditions, a new requirement applies (Implementation Guidance D.K, resolution 23). NIST IR 8547 makes RSA, ECDSA and EdDSA signatures and finite field and elliptic curve key establishment deprecated after 2030 and disallowed after 2035. SHA-1 is disallowed in FIPS validated modules after 2030, and NIST says its 112 bit symmetric and hash standards, such as SHA-224, are disallowed in 2030.",
  "dataDate": "2026-12-09",
- "fetchedAt": "2026-12-09T22:56:16Z",
+ "fetchedAt": "2026-12-26T19:50:11Z",
  "maxAgeDays": 30,
  "sample": false,
  "use": "Aggregates computed by the publisher from the public sources listed. Quote them with the data date and a link to the page. The sources keep their own terms.",
@@ -381,31 +381,31 @@
    "rows": [
     {
      "page": "CMVP Programmatic Transitions page",
-     "readOn": "2026-12-09",
+     "readOn": "2026-12-26",
      "changedOn": "",
      "flagged": false
     },
     {
      "page": "CMVP programme page",
-     "readOn": "2026-12-09",
+     "readOn": "2026-12-26",
      "changedOn": "",
      "flagged": false
     },
     {
      "page": "Implementation Guidance announcements",
-     "readOn": "2026-12-09",
+     "readOn": "2026-12-26",
      "changedOn": "",
      "flagged": false
     },
     {
      "page": "NIST IR 8547 landing page",
-     "readOn": "2026-12-09",
+     "readOn": "2026-12-26",
      "changedOn": "",
      "flagged": false
     },
     {
      "page": "SP 800-131A Rev. 3 draft landing page",
-     "readOn": "2026-12-09",
+     "readOn": "2026-12-26",
      "changedOn": "",
      "flagged": false
     }

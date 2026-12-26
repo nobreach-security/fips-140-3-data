@@ -2,7 +2,7 @@ table,quarter,total,l1,l2,l34,hist,few,month,certs,year,active,fifth,software,ha
 quarters,2024 Q1,5,0,0,0,0,5,,,,,,,,,,,
 quarters,2024 Q2,14,0,0,0,0,14,,,,,,,,,,,
 quarters,2024 Q3,89,21,6,0,60,2,,,,,,,,,,,
-quarters,2024 Q4,96,41,16,11,28,0,,,,,,,,,,,
+quarters,2024 Q4,96,40,13,11,32,0,,,,,,,,,,,
 quarters,2025 Q1,53,31,13,0,6,3,,,,,,,,,,,
 quarters,2025 Q2,37,28,6,0,0,3,,,,,,,,,,,
 quarters,2025 Q3,36,21,14,0,0,1,,,,,,,,,,,
@@ -10,7 +10,7 @@ quarters,2025 Q4,41,30,8,0,0,3,,,,,,,,,,,
 quarters,2026 Q1,102,93,0,6,0,3,,,,,,,,,,,
 quarters,2026 Q2,143,107,24,12,0,0,,,,,,,,,,,
 quarters,2026 Q3,171,117,40,14,0,0,,,,,,,,,,,
-quarters,2026 Q4 (partial),74,55,11,8,0,0,,,,,,,,,,,
+quarters,2026 Q4 (partial),93,66,18,9,0,0,,,,,,,,,,,
 months,,,,,,,,2023-12,0,,,,,,,,,
 months,,,,,,,,2024-01,1,,,,,,,,,
 months,,,,,,,,2024-02,1,,,,,,,,,
@@ -49,12 +49,12 @@ months,,,,,,,,2026-10,30,,,,,,,,,
 months,,,,,,,,2026-11,39,,,,,,,,,
 years,,,,,,,6,,,2022,6,2027,0,0,0,0,,
 years,,,,,,,6,,,2023,6,2028,0,0,0,0,,
-years,,,,,,,0,,,2024,113,2029,39,57,7,10,,
+years,,,,,,,0,,,2024,109,2029,38,54,7,10,,
 years,,,,,,,4,,,2025,161,2030,83,68,0,6,,
-years,,,,,,,0,,,2026,490,2031,254,182,15,39,,
-pace,,,,,,,,,,,,,,,,,Active FIPS 140-3 certificates,776
+years,,,,,,,0,,,2026,509,2031,261,193,15,40,,
+pace,,,,,,,,,,,,,,,,,Active FIPS 140-3 certificates,791
 pace,,,,,,,,,,,,,,,,,Validated in the last 12 whole months,501
 pace,,,,,,,,,,,,,,,,,"Certificates a month, last 12 months",41.8
-pace,,,,,,,,,,,,,,,,,Modules in process (NIST total),186
-pace,,,,,,,,,,,,,,,,,Months of queue at that pace,4.5
-pace,,,,,,,,,,,,,,,,,Active at levels 3 and 4,67
+pace,,,,,,,,,,,,,,,,,Modules in process (NIST total),182
+pace,,,,,,,,,,,,,,,,,Months of queue at that pace,4.4
+pace,,,,,,,,,,,,,,,,,Active at levels 3 and 4,68

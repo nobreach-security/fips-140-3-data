@@ -17,8 +17,8 @@ transitions,sha1,2031-01-01,SHA-1 in validated modules,Hash functions,Disallowed
 transitions,sig-dep,2031-01-01,"RSA, ECDSA and EdDSA signatures",Signatures,Deprecated,final,deprecated after 2030,"Still usable, with the risk accepted by the user. Plan ML-DSA, SLH-DSA, LMS or XMSS.","NIST IR 8547, section 4.1.1, Table 2",2026-12-09,,,,
 transitions,kex-dis,2036-01-01,"DH, MQV and RSA key establishment",Key establishment,Disallowed,final,disallowed after 2035,No longer approved for key establishment in a validated module.,"NIST IR 8547, section 4.1.2 (all quantum vulnerable key establishment, RSA included) and Table 4 (DH and MQV)",2026-12-09,,,,
 transitions,sig-dis,2036-01-01,"RSA, ECDSA and EdDSA signatures",Signatures,Disallowed,final,disallowed after 2035,No longer approved for signatures in a validated module.,"NIST IR 8547, section 4.1.1, Table 2",2026-12-09,,,,
-watch,,,,,,,,,,,CMVP Programmatic Transitions page,2026-12-09,,false
-watch,,,,,,,,,,,CMVP programme page,2026-12-09,,false
-watch,,,,,,,,,,,Implementation Guidance announcements,2026-12-09,,false
-watch,,,,,,,,,,,NIST IR 8547 landing page,2026-12-09,,false
-watch,,,,,,,,,,,SP 800-131A Rev. 3 draft landing page,2026-12-09,,false
+watch,,,,,,,,,,,CMVP Programmatic Transitions page,2026-12-26,,false
+watch,,,,,,,,,,,CMVP programme page,2026-12-26,,false
+watch,,,,,,,,,,,Implementation Guidance announcements,2026-12-26,,false
+watch,,,,,,,,,,,NIST IR 8547 landing page,2026-12-26,,false
+watch,,,,,,,,,,,SP 800-131A Rev. 3 draft landing page,2026-12-26,,false
