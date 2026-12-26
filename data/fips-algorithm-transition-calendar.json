@@ -1,0 +1,417 @@
+{
+ "name": "Approved algorithm transition calendar for FIPS 140-3 modules",
+ "question": "Which algorithms in my module have a published NIST end date, on which date, and what does each do to a certificate?",
+ "url": "https://www.nobreachsecurity.com/tools/fips-algorithm-transition-calendar/",
+ "publisher": {
+  "name": "NoBreach Security",
+  "url": "https://www.nobreachsecurity.com/"
+ },
+ "description": "As of 9 December 2026, NIST documents give 18 dated transitions that touch the cryptography of a FIPS 140-3 module: 16 final and 2 still in a draft, 8 of them already in effect. The next date is 1 January 2027: noise sources tested across operating conditions, a new requirement applies (Implementation Guidance D.K, resolution 23). NIST IR 8547 makes RSA, ECDSA and EdDSA signatures and finite field and elliptic curve key establishment deprecated after 2030 and disallowed after 2035. SHA-1 is disallowed in FIPS validated modules after 2030, and NIST says its 112 bit symmetric and hash standards, such as SHA-224, are disallowed in 2030.",
+ "dataDate": "2026-12-09",
+ "fetchedAt": "2026-12-09T22:56:16Z",
+ "maxAgeDays": 30,
+ "sample": false,
+ "use": "Aggregates computed by the publisher from the public sources listed. Quote them with the data date and a link to the page. The sources keep their own terms.",
+ "sources": [
+  {
+   "title": "CMVP Programmatic Transitions",
+   "publisher": "NIST Computer Security Resource Center",
+   "url": "https://csrc.nist.gov/projects/cryptographic-module-validation-program/programmatic-transitions",
+   "terms": "A work of the US federal government, published by NIST, and not subject to copyright in the United States (17 U.S.C. 105). We restate dates in our own words and acknowledge NIST as the source. The refresh reads this page once a day and keeps only a fingerprint of its text.",
+   "accessed": "2026-12-09"
+  },
+  {
+   "title": "Cryptographic Module Validation Program",
+   "publisher": "NIST Computer Security Resource Center",
+   "url": "https://csrc.nist.gov/projects/cryptographic-module-validation-program",
+   "terms": "A work of the US federal government, published by NIST, and not subject to copyright in the United States (17 U.S.C. 105). We restate dates in our own words and acknowledge NIST as the source. The refresh reads this page once a day and keeps only a fingerprint of its text.",
+   "accessed": "2026-12-09"
+  },
+  {
+   "title": "FIPS 140-3 Implementation Guidance announcements",
+   "publisher": "NIST Computer Security Resource Center",
+   "url": "https://csrc.nist.gov/projects/cryptographic-module-validation-program/fips-140-3-ig-announcements",
+   "terms": "A work of the US federal government, published by NIST, and not subject to copyright in the United States (17 U.S.C. 105). We restate dates in our own words and acknowledge NIST as the source. The refresh reads this page once a day and keeps only a fingerprint of its text.",
+   "accessed": "2026-12-09"
+  },
+  {
+   "title": "Implementation Guidance for FIPS 140-3 and the CMVP (edition of 3 December 2026)",
+   "publisher": "NIST and the Canadian Centre for Cyber Security",
+   "url": "https://csrc.nist.gov/csrc/media/Projects/cryptographic-module-validation-program/documents/fips%20140-3/FIPS%20140-3%20IG.pdf",
+   "terms": "A work of the US federal government, published by NIST, and not subject to copyright in the United States (17 U.S.C. 105). We restate dates in our own words and acknowledge NIST as the source. Watched through the announcements page, because the document itself is a large PDF.",
+   "accessed": "2026-12-09"
+  },
+  {
+   "title": "NIST IR 8547, Transition to Post-Quantum Cryptography Standards (final, 27 October 2026)",
+   "publisher": "NIST",
+   "url": "https://csrc.nist.gov/pubs/ir/8547/final",
+   "terms": "A work of the US federal government, published by NIST, and not subject to copyright in the United States (17 U.S.C. 105). We restate dates in our own words and acknowledge NIST as the source. The refresh reads this page once a day and keeps only a fingerprint of its text.",
+   "accessed": "2026-12-09"
+  },
+  {
+   "title": "SP 800-131A Rev. 3, Transitioning the Use of Cryptographic Algorithms and Key Lengths (initial public draft, 21 October 2024)",
+   "publisher": "NIST",
+   "url": "https://csrc.nist.gov/pubs/sp/800/131/a/r3/ipd",
+   "terms": "A work of the US federal government, published by NIST, and not subject to copyright in the United States (17 U.S.C. 105). We restate dates in our own words and acknowledge NIST as the source. The refresh reads this page once a day and keeps only a fingerprint of its text.",
+   "accessed": "2026-12-09"
+  }
+ ],
+ "method": [
+  "Each row is a date that a NIST document states, read by hand in that document and checked on the date shown beside it, with its section. Nothing is inferred from one algorithm to another.",
+  "We keep the source's own way of stating each date. A date given as after 2030 is drawn from 1 January 2031, and one given as in 2030 is drawn at 1 January 2030, with the source wording beside it.",
+  "Rows from the SP 800-131A Revision 3 draft are marked draft and drawn apart from final rows. NIST IR 8547 still cites that revision as a draft.",
+  "Once a day a script reads the five NIST pages behind the rows and keeps a fingerprint of their text, never the text. When a fingerprint changes after the date we checked the rows, those rows are flagged for a second reading.",
+  "The calculator picks the rows for the algorithms you tick and sorts them by date. It runs in your browser and sends nothing."
+ ],
+ "limits": [
+  "The calendar shows NIST approval dates for validated modules. Dates set by other authorities are on our post quantum deadline timeline.",
+  "What happens to one certificate depends on its own caveats, algorithm list and security policy. Read those first.",
+  "SP 800-131A Revision 3 is a draft, so its rows can change or disappear.",
+  "The Implementation Guidance changes several times a year. The fingerprint tells us that a page changed, not what changed: the rows stay as checked until we read them again.",
+  "A row that says no new submissions does not move existing certificates to the Historical List unless the row says so."
+ ],
+ "figures": [
+  {
+   "id": "tracked",
+   "label": "Dated transitions tracked",
+   "value": 18
+  },
+  {
+   "id": "in-effect",
+   "label": "Already in effect",
+   "value": 8
+  },
+  {
+   "id": "next-date",
+   "label": "Next date",
+   "value": "1 Jan 2027"
+  },
+  {
+   "id": "after-2030",
+   "label": "Changes from 1 January 2031",
+   "value": 5
+  }
+ ],
+ "tables": [
+  {
+   "id": "transitions",
+   "title": "NIST transitions for FIPS 140-3 modules",
+   "columns": [
+    {
+     "key": "id",
+     "label": "Row"
+    },
+    {
+     "key": "date",
+     "label": "Drawn on"
+    },
+    {
+     "key": "what",
+     "label": "What"
+    },
+    {
+     "key": "family",
+     "label": "Family"
+    },
+    {
+     "key": "change",
+     "label": "Change"
+    },
+    {
+     "key": "status",
+     "label": "Status"
+    },
+    {
+     "key": "wording",
+     "label": "The source says"
+    },
+    {
+     "key": "effect",
+     "label": "Effect on a module"
+    },
+    {
+     "key": "where",
+     "label": "Document and section"
+    },
+    {
+     "key": "checked",
+     "label": "Checked on"
+    }
+   ],
+   "rows": [
+    {
+     "id": "fips2-new",
+     "date": "2021-09-22",
+     "what": "FIPS 140-2: no submissions for new certificates",
+     "family": "Programme rules",
+     "change": "No new submissions",
+     "status": "final",
+     "wording": "22 September 2021",
+     "effect": "New modules are validated against FIPS 140-3 only.",
+     "where": "Programme page, FIPS 140-3 transition timeline",
+     "checked": "2026-12-09"
+    },
+    {
+     "id": "fips2-reports",
+     "date": "2022-04-01",
+     "what": "FIPS 140-2: only reports that keep the sunset date",
+     "family": "Programme rules",
+     "change": "No new submissions",
+     "status": "final",
+     "wording": "1 April 2022",
+     "effect": "A FIPS 140-2 certificate could still be updated, but no report could move its sunset date.",
+     "where": "Programme page, overview and transition timeline",
+     "checked": "2026-12-09"
+    },
+    {
+     "id": "ent-esv",
+     "date": "2023-01-01",
+     "what": "Entropy validated on its own (ESV)",
+     "family": "Random bits and entropy",
+     "change": "No new submissions",
+     "status": "final",
+     "wording": "submissions until 1 January 2023; an entropy certificate afterwards",
+     "effect": "Entropy is no longer validated inside a module submission: the module cites an entropy certificate. Existing certificates were not moved for it.",
+     "where": "CMVP transitions page, historical list dates, row ENT, footnote 9",
+     "checked": "2026-12-09"
+    },
+    {
+     "id": "fips-186-5",
+     "date": "2023-07-25",
+     "what": "FIPS 186-5 tests for RSA, ECDSA and EdDSA",
+     "family": "Signatures",
+     "change": "New requirement",
+     "status": "final",
+     "wording": "25 July 2023",
+     "effect": "A submission that sets or resets a sunset date carries signature tests to FIPS 186-5.",
+     "where": "CMVP transitions page, testing and submission dates, row FIPS 186-5",
+     "checked": "2026-12-09"
+    },
+    {
+     "id": "rsa-v15",
+     "date": "2024-01-01",
+     "what": "RSA key transport, PKCS#1 v1.5 padding only",
+     "family": "Key establishment",
+     "change": "Moved to Historical",
+     "status": "final",
+     "wording": "submissions until 31 December 2023; FIPS 140-3 modules historical from 1 January 2024",
+     "effect": "A FIPS 140-3 certificate that relied on this key transport moved to the Historical List.",
+     "where": "CMVP transitions page, historical list dates, row PKCS#1 v1.5, footnote 5",
+     "checked": "2026-12-09"
+    },
+    {
+     "id": "tdes",
+     "date": "2024-01-01",
+     "what": "Triple-DES encryption",
+     "family": "Block ciphers",
+     "change": "Moved to Historical",
+     "status": "final",
+     "wording": "submissions until 31 December 2023; FIPS 140-3 modules historical from 1 January 2024",
+     "effect": "A FIPS 140-3 certificate that still offered Triple-DES encryption moved to the Historical List. Decryption stays allowed for legacy use.",
+     "where": "CMVP transitions page, historical list dates, row Triple-DES, footnote 7",
+     "checked": "2026-12-09"
+    },
+    {
+     "id": "dsa-186-4",
+     "date": "2024-02-04",
+     "what": "FIPS 186-4 DSA and X9.31 RSA generation",
+     "family": "Signatures",
+     "change": "No new submissions",
+     "status": "final",
+     "wording": "submissions until 4 February 2024",
+     "effect": "No new submission may claim these generation functions. Certificates were not moved to the Historical List for it.",
+     "where": "CMVP transitions page, historical list dates, row FIPS 186-4, footnote 8",
+     "checked": "2026-12-09"
+    },
+    {
+     "id": "fips2-hist",
+     "date": "2026-09-22",
+     "what": "FIPS 140-2 certificates go historical",
+     "family": "Programme rules",
+     "change": "Moved to Historical",
+     "status": "final",
+     "wording": "after 21 September 2026",
+     "effect": "The CMVP page says remaining FIPS 140-2 certificates move to the Historical List, which is not for new systems.",
+     "where": "Programme page, FIPS 140-3 transition timeline",
+     "checked": "2026-12-09"
+    },
+    {
+     "id": "dk-conditions",
+     "date": "2027-01-01",
+     "what": "Noise sources tested across operating conditions",
+     "family": "Random bits and entropy",
+     "change": "New requirement",
+     "status": "final",
+     "wording": "a strong recommendation through 31 December 2026, a requirement afterwards",
+     "effect": "Entropy evidence for a physical noise source must cover the conditions it operates in.",
+     "where": "Implementation Guidance D.K, resolution 23",
+     "checked": "2026-12-09"
+    },
+    {
+     "id": "du-rbg",
+     "date": "2028-05-20",
+     "what": "New submissions cite RBG certificates",
+     "family": "Random bits and entropy",
+     "change": "New requirement",
+     "status": "final",
+     "wording": "20 May 2028",
+     "effect": "A new module submission references a random bit generator (G) certificate and meets SP 800-90C; an entropy (E) certificate cited directly is no longer accepted.",
+     "where": "Implementation Guidance D.U, transition TRNS.1",
+     "checked": "2026-12-09"
+    },
+    {
+     "id": "h112",
+     "date": "2030-01-01",
+     "what": "112 bit symmetric and hash standards",
+     "family": "Hash functions",
+     "change": "Disallowed",
+     "status": "final",
+     "wording": "disallowed in 2030",
+     "effect": "Protection at the 112 bit level is no longer applied with them. Move to 128 bit strength or more.",
+     "where": "NIST IR 8547, section 4.1.3 and Table 8 (SHA-224, SHA3-224)",
+     "checked": "2026-12-09"
+    },
+    {
+     "id": "h224-draft",
+     "date": "2031-01-01",
+     "what": "224 bit hashes, applying protection",
+     "family": "Hash functions",
+     "change": "Disallowed",
+     "status": "draft",
+     "wording": "deprecated through 31 December 2030, disallowed after (draft)",
+     "effect": "Proposed: SHA-224, SHA-512/224 and SHA3-224 no longer apply protection; checking old data becomes legacy use.",
+     "where": "SP 800-131A Rev. 3 draft, section 11, Table 13",
+     "checked": "2026-12-09"
+    },
+    {
+     "id": "kex-dep",
+     "date": "2031-01-01",
+     "what": "DH, MQV and RSA key establishment",
+     "family": "Key establishment",
+     "change": "Deprecated",
+     "status": "final",
+     "wording": "deprecated after 2030",
+     "effect": "Still usable, with the risk accepted by the user. Plan ML-KEM, alone or in a hybrid.",
+     "where": "NIST IR 8547, section 4.1.2 (all quantum vulnerable key establishment, RSA included) and Table 4 (DH and MQV)",
+     "checked": "2026-12-09"
+    },
+    {
+     "id": "s112-draft",
+     "date": "2031-01-01",
+     "what": "112 bit keys such as RSA-2048 and P-224",
+     "family": "Signatures",
+     "change": "Deprecated",
+     "status": "draft",
+     "wording": "acceptable through 31 December 2030, deprecated after (draft)",
+     "effect": "Proposed: keys at the 112 bit level become deprecated for signatures and key establishment.",
+     "where": "SP 800-131A Rev. 3 draft, sections 1.2.3, 3, 6 and 7",
+     "checked": "2026-12-09"
+    },
+    {
+     "id": "sha1",
+     "date": "2031-01-01",
+     "what": "SHA-1 in validated modules",
+     "family": "Hash functions",
+     "change": "Disallowed",
+     "status": "final",
+     "wording": "disallowed in FIPS validated modules after 2030",
+     "effect": "A validated module may no longer offer SHA-1.",
+     "where": "NIST IR 8547, Table 8, footnote 4",
+     "checked": "2026-12-09"
+    },
+    {
+     "id": "sig-dep",
+     "date": "2031-01-01",
+     "what": "RSA, ECDSA and EdDSA signatures",
+     "family": "Signatures",
+     "change": "Deprecated",
+     "status": "final",
+     "wording": "deprecated after 2030",
+     "effect": "Still usable, with the risk accepted by the user. Plan ML-DSA, SLH-DSA, LMS or XMSS.",
+     "where": "NIST IR 8547, section 4.1.1, Table 2",
+     "checked": "2026-12-09"
+    },
+    {
+     "id": "kex-dis",
+     "date": "2036-01-01",
+     "what": "DH, MQV and RSA key establishment",
+     "family": "Key establishment",
+     "change": "Disallowed",
+     "status": "final",
+     "wording": "disallowed after 2035",
+     "effect": "No longer approved for key establishment in a validated module.",
+     "where": "NIST IR 8547, section 4.1.2 (all quantum vulnerable key establishment, RSA included) and Table 4 (DH and MQV)",
+     "checked": "2026-12-09"
+    },
+    {
+     "id": "sig-dis",
+     "date": "2036-01-01",
+     "what": "RSA, ECDSA and EdDSA signatures",
+     "family": "Signatures",
+     "change": "Disallowed",
+     "status": "final",
+     "wording": "disallowed after 2035",
+     "effect": "No longer approved for signatures in a validated module.",
+     "where": "NIST IR 8547, section 4.1.1, Table 2",
+     "checked": "2026-12-09"
+    }
+   ]
+  },
+  {
+   "id": "watch",
+   "title": "Source pages watched for change",
+   "columns": [
+    {
+     "key": "page",
+     "label": "Page"
+    },
+    {
+     "key": "readOn",
+     "label": "Last read"
+    },
+    {
+     "key": "changedOn",
+     "label": "Last changed"
+    },
+    {
+     "key": "flagged",
+     "label": "Rows to read again"
+    }
+   ],
+   "rows": [
+    {
+     "page": "CMVP Programmatic Transitions page",
+     "readOn": "2026-12-09",
+     "changedOn": "",
+     "flagged": false
+    },
+    {
+     "page": "CMVP programme page",
+     "readOn": "2026-12-09",
+     "changedOn": "",
+     "flagged": false
+    },
+    {
+     "page": "Implementation Guidance announcements",
+     "readOn": "2026-12-09",
+     "changedOn": "",
+     "flagged": false
+    },
+    {
+     "page": "NIST IR 8547 landing page",
+     "readOn": "2026-12-09",
+     "changedOn": "",
+     "flagged": false
+    },
+    {
+     "page": "SP 800-131A Rev. 3 draft landing page",
+     "readOn": "2026-12-09",
+     "changedOn": "",
+     "flagged": false
+    }
+   ]
+  }
+ ],
+ "markdown": "https://www.nobreachsecurity.com/tools/fips-algorithm-transition-calendar/index.md",
+ "csv": "https://www.nobreachsecurity.com/tools/fips-algorithm-transition-calendar/data.csv"
+}

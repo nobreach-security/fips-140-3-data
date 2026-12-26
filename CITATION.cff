@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use this data, please cite it as below."
+type: dataset
+title: "FIPS 140-3 open data"
+abstract: "Daily data on NIST's FIPS 140-3 validation queue, the active certificates and the dated algorithm transitions, as CSV and JSON under CC BY 4.0. Live charts at nobreachsecurity.com."
+authors:
+  - name: "NoBreach Security"
+    website: "https://www.nobreachsecurity.com/"
+license: CC-BY-4.0
+url: "https://www.nobreachsecurity.com/tools/fips-140-3-validation-queue/"
+keywords:
+  - "FIPS 140-3"
+  - "CMVP"
+  - "NIST"
+  - "cryptographic module validation"
+  - "open data"

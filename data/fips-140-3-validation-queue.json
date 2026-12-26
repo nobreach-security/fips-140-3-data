@@ -1,0 +1,325 @@
+{
+ "name": "The FIPS 140-3 validation queue, stage by stage",
+ "question": "How long is the FIPS 140-3 queue, and where does my module stand in it?",
+ "url": "https://www.nobreachsecurity.com/tools/fips-140-3-validation-queue/",
+ "publisher": {
+  "name": "NoBreach Security",
+  "url": "https://www.nobreachsecurity.com/"
+ },
+ "description": "As of 9 December 2026, NIST's Modules In Process list showed 174 FIPS 140-3 modules with a stage (186 listed in total), and 226 more were under test at laboratories. The median module had been in its current stage for 34 days, and one in ten for more than 156 days. The largest group, 69 modules, was in review, and 38% of all modules in process were waiting on their laboratory.",
+ "dataDate": "2026-12-09",
+ "fetchedAt": "2026-12-09T22:56:14Z",
+ "maxAgeDays": 4,
+ "sample": false,
+ "use": "Aggregates computed by the publisher from the public sources listed. Quote them with the data date and a link to the page. The sources keep their own terms.",
+ "sources": [
+  {
+   "title": "Modules In Process List",
+   "publisher": "NIST Computer Security Resource Center",
+   "url": "https://csrc.nist.gov/Projects/cryptographic-module-validation-program/modules-in-process/modules-in-process-list",
+   "terms": "A work of the US federal government, published by NIST, and not subject to copyright in the United States (17 U.S.C. 105). Read once a day. We keep and publish counts and durations only, never a module or vendor name.",
+   "accessed": "2026-12-09"
+  },
+  {
+   "title": "Implementation Under Test List",
+   "publisher": "NIST Computer Security Resource Center",
+   "url": "https://csrc.nist.gov/Projects/cryptographic-module-validation-program/modules-in-process/iut-list",
+   "terms": "A work of the US federal government, published by NIST, and not subject to copyright in the United States (17 U.S.C. 105). Read once a day. We keep and publish counts and durations only, never a module or vendor name.",
+   "accessed": "2026-12-09"
+  },
+  {
+   "title": "Modules In Process: stage definitions",
+   "publisher": "NIST Computer Security Resource Center",
+   "url": "https://csrc.nist.gov/Projects/cryptographic-module-validation-program/modules-in-process",
+   "terms": "A work of the US federal government, published by NIST, and not subject to copyright in the United States (17 U.S.C. 105). Read once a day. We keep and publish counts and durations only, never a module or vendor name.",
+   "accessed": "2026-12-09"
+  }
+ ],
+ "method": [
+  "A script we run once a day reads NIST's Modules In Process list and its Implementation Under Test list. From each row it reads the standard and the status with its date, and adds the rows up: for each stage and date, how many modules. Module and vendor names are not read into the data, and no row for a single module is stored.",
+  "Days in the current stage are the date of the data minus the date NIST shows beside the status. NIST says the list gives, for each submission, the status and the date it went into that state.",
+  "Percentiles use linear interpolation between ranks: the median is the 50th percentile, and the 90th percentile is the wait that nine in ten modules are below.",
+  "Stages are grouped by who has the next move, following NIST's own description of each stage: the laboratory, the CMVP, both in finalization, or payment of the cost recovery fee.",
+  "The calculator compares the date you enter with the modules now in the same stage. It runs in your browser and sends nothing."
+ ],
+ "limits": [
+  "Time in the current stage is not time to a certificate. Modules still waiting are counted at their wait so far, so finished waits are longer than these figures.",
+  "NIST shows a stage only for the modules it displays. Modules that are not displayed are counted in the total but have no stage or date.",
+  "Listing is voluntary. A module that is not on either list can still be in testing or in review.",
+  "A module that goes back to an earlier stage gets a new date, so a long journey can look like a short wait.",
+  "The Implementation Under Test date is the date given for the entry. NIST calls that list a marketing service for vendors, so a long time on it can mean a paused project as well as long testing.",
+  "Our history starts with the first refresh. A trend needs several weeks of readings before it means anything."
+ ],
+ "figures": [
+  {
+   "id": "in-process",
+   "label": "Modules in process at the CMVP",
+   "value": 174
+  },
+  {
+   "id": "under-test",
+   "label": "Under test at laboratories",
+   "value": 226
+  },
+  {
+   "id": "median-wait",
+   "label": "Median time in the current stage",
+   "value": 34,
+   "unit": "days"
+  },
+  {
+   "id": "on-the-lab",
+   "label": "Waiting on the laboratory",
+   "value": 66
+  }
+ ],
+ "tables": [
+  {
+   "id": "stages",
+   "title": "Modules and days in the current stage, by stage",
+   "columns": [
+    {
+     "key": "stage",
+     "label": "Stage"
+    },
+    {
+     "key": "modules",
+     "label": "Modules"
+    },
+    {
+     "key": "median",
+     "label": "Median days"
+    },
+    {
+     "key": "p75",
+     "label": "75th percentile days"
+    },
+    {
+     "key": "p90",
+     "label": "90th percentile days"
+    },
+    {
+     "key": "longest",
+     "label": "Longest days"
+    },
+    {
+     "key": "next",
+     "label": "Next move"
+    }
+   ],
+   "rows": [
+    {
+     "stage": "Under test at a laboratory",
+     "modules": 226,
+     "median": 352,
+     "p75": 608,
+     "p90": 789,
+     "longest": 1006,
+     "next": "Laboratory testing"
+    },
+    {
+     "stage": "Pending resubmission",
+     "modules": 14,
+     "median": 92,
+     "p75": 189,
+     "p90": 225,
+     "longest": 373,
+     "next": "The laboratory"
+    },
+    {
+     "stage": "Pending review",
+     "modules": 15,
+     "median": 7,
+     "p75": 185,
+     "p90": 370,
+     "longest": 488,
+     "next": "The CMVP"
+    },
+    {
+     "stage": "In review",
+     "modules": 69,
+     "median": 41,
+     "p75": 64,
+     "p90": 89,
+     "longest": 132,
+     "next": "The CMVP"
+    },
+    {
+     "stage": "Comment resolution, laboratory",
+     "modules": 52,
+     "median": 29,
+     "p75": 65,
+     "p90": 180,
+     "longest": 314,
+     "next": "The laboratory"
+    },
+    {
+     "stage": "Comment resolution, CMVP",
+     "modules": 22,
+     "median": 19,
+     "p75": 59,
+     "p90": 76,
+     "longest": 77,
+     "next": "The CMVP"
+    },
+    {
+     "stage": "Finalization",
+     "modules": 2,
+     "median": 17,
+     "p75": 19,
+     "p90": 19,
+     "longest": 20,
+     "next": "The CMVP and the laboratory"
+    }
+   ]
+  },
+  {
+   "id": "wait",
+   "title": "Modules in process by days in the current stage",
+   "columns": [
+    {
+     "key": "range",
+     "label": "Days in stage"
+    },
+    {
+     "key": "modules",
+     "label": "Modules"
+    }
+   ],
+   "rows": [
+    {
+     "range": "0 to 6 days",
+     "modules": 25
+    },
+    {
+     "range": "7 to 13 days",
+     "modules": 12
+    },
+    {
+     "range": "14 to 29 days",
+     "modules": 46
+    },
+    {
+     "range": "30 to 59 days",
+     "modules": 37
+    },
+    {
+     "range": "60 to 89 days",
+     "modules": 24
+    },
+    {
+     "range": "90 to 119 days",
+     "modules": 5
+    },
+    {
+     "range": "120 to 179 days",
+     "modules": 9
+    },
+    {
+     "range": "180 to 269 days",
+     "modules": 10
+    },
+    {
+     "range": "270 to 364 days",
+     "modules": 3
+    },
+    {
+     "range": "365 days or more",
+     "modules": 3
+    }
+   ]
+  },
+  {
+   "id": "iut",
+   "title": "Modules under test by days on the laboratory list",
+   "columns": [
+    {
+     "key": "range",
+     "label": "Days on the list"
+    },
+    {
+     "key": "modules",
+     "label": "Modules"
+    }
+   ],
+   "rows": [
+    {
+     "range": "0 to 29 days",
+     "modules": 13
+    },
+    {
+     "range": "30 to 89 days",
+     "modules": 17
+    },
+    {
+     "range": "90 to 179 days",
+     "modules": 36
+    },
+    {
+     "range": "180 to 269 days",
+     "modules": 28
+    },
+    {
+     "range": "270 to 364 days",
+     "modules": 27
+    },
+    {
+     "range": "365 to 539 days",
+     "modules": 38
+    },
+    {
+     "range": "540 to 729 days",
+     "modules": 37
+    },
+    {
+     "range": "730 days or more",
+     "modules": 30
+    }
+   ]
+  },
+  {
+   "id": "lists",
+   "title": "The two NIST lists",
+   "columns": [
+    {
+     "key": "list",
+     "label": "List"
+    },
+    {
+     "key": "updated",
+     "label": "Last updated"
+    },
+    {
+     "key": "shown",
+     "label": "Displayed"
+    },
+    {
+     "key": "hidden",
+     "label": "Not displayed"
+    },
+    {
+     "key": "total",
+     "label": "Total"
+    }
+   ],
+   "rows": [
+    {
+     "list": "Modules In Process",
+     "updated": "2026-12-09",
+     "shown": 174,
+     "hidden": 12,
+     "total": 186
+    },
+    {
+     "list": "Implementation Under Test",
+     "updated": "2026-12-09",
+     "shown": 226,
+     "hidden": 0,
+     "total": 226
+    }
+   ]
+  }
+ ],
+ "markdown": "https://www.nobreachsecurity.com/tools/fips-140-3-validation-queue/index.md",
+ "csv": "https://www.nobreachsecurity.com/tools/fips-140-3-validation-queue/data.csv"
+}

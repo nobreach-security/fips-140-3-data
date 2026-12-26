@@ -1,0 +1,557 @@
+{
+ "name": "FIPS 140-3 certificates: how many, at which level, and when to start again",
+ "question": "How many FIPS 140-3 certificates are issued, at which level, and when must my revalidation start?",
+ "url": "https://www.nobreachsecurity.com/tools/fips-140-3-certificate-observatory/",
+ "publisher": {
+  "name": "NoBreach Security",
+  "url": "https://www.nobreachsecurity.com/"
+ },
+ "description": "As of 9 December 2026, NIST's validated modules list held 776 active FIPS 140-3 certificates, and 501 certificates carry a validation date in the 12 months to the end of Nov 2026, about 41.8 a month. 9% of active certificates are at overall level 3 or 4, and the most common level is level 1, with 563 certificates. With 186 modules on NIST's Modules In Process list, the queue holds about 4.5 months of certificates at the pace of the last 12 months. That pace is up 181% on the 12 months before, when 178 certificates were validated.",
+ "dataDate": "2026-12-09",
+ "fetchedAt": "2026-12-09T23:12:13Z",
+ "maxAgeDays": 8,
+ "sample": false,
+ "use": "Aggregates computed by the publisher from the public sources listed. Quote them with the data date and a link to the page. The sources keep their own terms.",
+ "sources": [
+  {
+   "title": "Validated modules search: FIPS 140-3, active, overall level 1",
+   "publisher": "NIST Computer Security Resource Center",
+   "url": "https://csrc.nist.gov/projects/cryptographic-module-validation-program/validated-modules/search?SearchMode=Advanced&Standard=140-3&ValidationYear=0&CertificateStatus=Active&OverallLevel=1",
+   "terms": "A work of the US federal government, published by NIST, and not subject to copyright in the United States (17 U.S.C. 105). Read once a day at a polite rate. We keep and publish counts only, never a certificate number, module, vendor or laboratory name.",
+   "accessed": "2026-12-09"
+  },
+  {
+   "title": "Validated modules search: FIPS 140-3, active, overall level 2",
+   "publisher": "NIST Computer Security Resource Center",
+   "url": "https://csrc.nist.gov/projects/cryptographic-module-validation-program/validated-modules/search?SearchMode=Advanced&Standard=140-3&ValidationYear=0&CertificateStatus=Active&OverallLevel=2",
+   "terms": "A work of the US federal government, published by NIST, and not subject to copyright in the United States (17 U.S.C. 105). Read once a day at a polite rate. We keep and publish counts only, never a certificate number, module, vendor or laboratory name.",
+   "accessed": "2026-12-09"
+  },
+  {
+   "title": "Validated modules search: FIPS 140-3, active, overall level 3",
+   "publisher": "NIST Computer Security Resource Center",
+   "url": "https://csrc.nist.gov/projects/cryptographic-module-validation-program/validated-modules/search?SearchMode=Advanced&Standard=140-3&ValidationYear=0&CertificateStatus=Active&OverallLevel=3",
+   "terms": "A work of the US federal government, published by NIST, and not subject to copyright in the United States (17 U.S.C. 105). Read once a day at a polite rate. We keep and publish counts only, never a certificate number, module, vendor or laboratory name.",
+   "accessed": "2026-12-09"
+  },
+  {
+   "title": "Validated modules search: FIPS 140-3, active, overall level 4",
+   "publisher": "NIST Computer Security Resource Center",
+   "url": "https://csrc.nist.gov/projects/cryptographic-module-validation-program/validated-modules/search?SearchMode=Advanced&Standard=140-3&ValidationYear=0&CertificateStatus=Active&OverallLevel=4",
+   "terms": "A work of the US federal government, published by NIST, and not subject to copyright in the United States (17 U.S.C. 105). Read once a day at a polite rate. We keep and publish counts only, never a certificate number, module, vendor or laboratory name.",
+   "accessed": "2026-12-09"
+  },
+  {
+   "title": "Validated modules search: FIPS 140-3, active, every level",
+   "publisher": "NIST Computer Security Resource Center",
+   "url": "https://csrc.nist.gov/projects/cryptographic-module-validation-program/validated-modules/search?SearchMode=Advanced&Standard=140-3&ValidationYear=0&CertificateStatus=Active",
+   "terms": "A work of the US federal government, published by NIST, and not subject to copyright in the United States (17 U.S.C. 105). Read once a day at a polite rate. We keep and publish counts only, never a certificate number, module, vendor or laboratory name.",
+   "accessed": "2026-12-09"
+  },
+  {
+   "title": "Validated modules search: FIPS 140-3, historical",
+   "publisher": "NIST Computer Security Resource Center",
+   "url": "https://csrc.nist.gov/projects/cryptographic-module-validation-program/validated-modules/search?SearchMode=Advanced&Standard=140-3&ValidationYear=0&CertificateStatus=Historical",
+   "terms": "A work of the US federal government, published by NIST, and not subject to copyright in the United States (17 U.S.C. 105). Read once a day at a polite rate. We keep and publish counts only, never a certificate number, module, vendor or laboratory name.",
+   "accessed": "2026-12-09"
+  },
+  {
+   "title": "Modules In Process List",
+   "publisher": "NIST Computer Security Resource Center",
+   "url": "https://csrc.nist.gov/Projects/cryptographic-module-validation-program/modules-in-process/modules-in-process-list",
+   "terms": "A work of the US federal government, published by NIST, and not subject to copyright in the United States (17 U.S.C. 105). Read once a day at a polite rate. We keep and publish counts only, never a certificate number, module, vendor or laboratory name.",
+   "accessed": "2026-12-09"
+  },
+  {
+   "title": "Cryptographic Module Validation Program: validated modules search",
+   "publisher": "NIST Computer Security Resource Center",
+   "url": "https://csrc.nist.gov/projects/cryptographic-module-validation-program/validated-modules/search",
+   "terms": "A work of the US federal government, published by NIST, and not subject to copyright in the United States (17 U.S.C. 105). Read once a day at a polite rate. We keep and publish counts only, never a certificate number, module, vendor or laboratory name.",
+   "accessed": "2026-12-09"
+  },
+  {
+   "title": "Cryptographic Module Validation Program (programme page, updated 4 December 2026)",
+   "publisher": "NIST Computer Security Resource Center",
+   "url": "https://csrc.nist.gov/projects/cryptographic-module-validation-program",
+   "terms": "A work of the US federal government, published by NIST, and not subject to copyright in the United States (17 U.S.C. 105). Read once a day at a polite rate. We keep and publish counts only, never a certificate number, module, vendor or laboratory name.",
+   "accessed": "2026-12-09"
+  }
+ ],
+ "method": [
+  "A script we run once a day reads NIST's validated modules search for FIPS 140-3 certificates, once for each overall security level and once for the historical list. From each result row it reads only the module type and the validation date; the certificate number, vendor and module cells are skipped unread. Rows are added up by month, level and type.",
+  "Each search page prints how many certificates match. The script stops and keeps the stored data when the rows it read differ from that number, or when the four level searches do not add up to the search with no level.",
+  "The month of a certificate is the month of the validation date NIST shows in the search results. Quarters and the last 12 months are counted in whole calendar months before the date of the data.",
+  "The queue figure is the total NIST prints on its Modules In Process list. Months of queue at the current pace is that total divided by the average number of new certificates a month over the last 12 full months, an application of Little's law (average time in a system equals the number inside divided by the rate out).",
+  "The plan back calculator subtracts that queue estimate, with an optional margin of 50 percent, and your own laboratory testing time from the sunset date printed on your certificate. It runs in your browser and sends nothing.",
+  "Any cross tabulated cell below 5 certificates is folded into a part called fewer than 5, so no count can point at one company. Levels 3 and 4 are shown together for the same reason."
+ ],
+ "limits": [
+  "The search results show one validation date for each certificate. A certificate with later validations in its history may be listed under a later date, so a month count is a count by the date listed on the day of the data, not always the month of first issue.",
+  "Revoked certificates are not counted, and certificates moved to the historical list carry no level here because we read that list once without a level filter.",
+  "The queue estimate assumes a steady pace. The Modules In Process list also holds submissions that do not end in a new certificate, such as some updates, so the estimate is a rough average, observed and not a forecast.",
+  "Time at the laboratory before submission is not on any public list and is not measured. The calculator takes your own estimate of it.",
+  "Sunset dates are printed on each certificate page and are not read here: enter your own. NIST gives five years for a full validation and two for an interim one.",
+  "Our history starts with the first refresh, so a trend in the queue estimate needs several weeks of readings."
+ ],
+ "figures": [
+  {
+   "id": "active",
+   "label": "Active FIPS 140-3 certificates",
+   "value": 776
+  },
+  {
+   "id": "issued-12",
+   "label": "Issued in the last 12 months",
+   "value": 501
+  },
+  {
+   "id": "queue-months",
+   "label": "Queue at the current pace",
+   "value": 4.5,
+   "unit": "months"
+  },
+  {
+   "id": "high-level",
+   "label": "Active at level 3 or 4",
+   "value": "9%"
+  }
+ ],
+ "tables": [
+  {
+   "id": "quarters",
+   "title": "FIPS 140-3 certificates by quarter and level (cells below 5 folded)",
+   "columns": [
+    {
+     "key": "quarter",
+     "label": "Quarter"
+    },
+    {
+     "key": "total",
+     "label": "Certificates"
+    },
+    {
+     "key": "l1",
+     "label": "Level 1"
+    },
+    {
+     "key": "l2",
+     "label": "Level 2"
+    },
+    {
+     "key": "l34",
+     "label": "Levels 3 and 4"
+    },
+    {
+     "key": "hist",
+     "label": "Now historical"
+    },
+    {
+     "key": "few",
+     "label": "Fewer than 5"
+    }
+   ],
+   "rows": [
+    {
+     "quarter": "2024 Q1",
+     "total": 5,
+     "l1": 0,
+     "l2": 0,
+     "l34": 0,
+     "hist": 0,
+     "few": 5
+    },
+    {
+     "quarter": "2024 Q2",
+     "total": 14,
+     "l1": 0,
+     "l2": 0,
+     "l34": 0,
+     "hist": 0,
+     "few": 14
+    },
+    {
+     "quarter": "2024 Q3",
+     "total": 89,
+     "l1": 21,
+     "l2": 6,
+     "l34": 0,
+     "hist": 60,
+     "few": 2
+    },
+    {
+     "quarter": "2024 Q4",
+     "total": 96,
+     "l1": 41,
+     "l2": 16,
+     "l34": 11,
+     "hist": 28,
+     "few": 0
+    },
+    {
+     "quarter": "2025 Q1",
+     "total": 53,
+     "l1": 31,
+     "l2": 13,
+     "l34": 0,
+     "hist": 6,
+     "few": 3
+    },
+    {
+     "quarter": "2025 Q2",
+     "total": 37,
+     "l1": 28,
+     "l2": 6,
+     "l34": 0,
+     "hist": 0,
+     "few": 3
+    },
+    {
+     "quarter": "2025 Q3",
+     "total": 36,
+     "l1": 21,
+     "l2": 14,
+     "l34": 0,
+     "hist": 0,
+     "few": 1
+    },
+    {
+     "quarter": "2025 Q4",
+     "total": 41,
+     "l1": 30,
+     "l2": 8,
+     "l34": 0,
+     "hist": 0,
+     "few": 3
+    },
+    {
+     "quarter": "2026 Q1",
+     "total": 102,
+     "l1": 93,
+     "l2": 0,
+     "l34": 6,
+     "hist": 0,
+     "few": 3
+    },
+    {
+     "quarter": "2026 Q2",
+     "total": 143,
+     "l1": 107,
+     "l2": 24,
+     "l34": 12,
+     "hist": 0,
+     "few": 0
+    },
+    {
+     "quarter": "2026 Q3",
+     "total": 171,
+     "l1": 117,
+     "l2": 40,
+     "l34": 14,
+     "hist": 0,
+     "few": 0
+    },
+    {
+     "quarter": "2026 Q4 (partial)",
+     "total": 74,
+     "l1": 55,
+     "l2": 11,
+     "l34": 8,
+     "hist": 0,
+     "few": 0
+    }
+   ]
+  },
+  {
+   "id": "months",
+   "title": "FIPS 140-3 certificates per month, last 36 months",
+   "columns": [
+    {
+     "key": "month",
+     "label": "Month"
+    },
+    {
+     "key": "certs",
+     "label": "Certificates"
+    }
+   ],
+   "rows": [
+    {
+     "month": "2023-12",
+     "certs": 0
+    },
+    {
+     "month": "2024-01",
+     "certs": 1
+    },
+    {
+     "month": "2024-02",
+     "certs": 1
+    },
+    {
+     "month": "2024-03",
+     "certs": 3
+    },
+    {
+     "month": "2024-04",
+     "certs": 2
+    },
+    {
+     "month": "2024-05",
+     "certs": 3
+    },
+    {
+     "month": "2024-06",
+     "certs": 9
+    },
+    {
+     "month": "2024-07",
+     "certs": 29
+    },
+    {
+     "month": "2024-08",
+     "certs": 33
+    },
+    {
+     "month": "2024-09",
+     "certs": 27
+    },
+    {
+     "month": "2024-10",
+     "certs": 34
+    },
+    {
+     "month": "2024-11",
+     "certs": 35
+    },
+    {
+     "month": "2024-12",
+     "certs": 27
+    },
+    {
+     "month": "2025-01",
+     "certs": 18
+    },
+    {
+     "month": "2025-02",
+     "certs": 20
+    },
+    {
+     "month": "2025-03",
+     "certs": 15
+    },
+    {
+     "month": "2025-04",
+     "certs": 16
+    },
+    {
+     "month": "2025-05",
+     "certs": 9
+    },
+    {
+     "month": "2025-06",
+     "certs": 12
+    },
+    {
+     "month": "2025-07",
+     "certs": 14
+    },
+    {
+     "month": "2025-08",
+     "certs": 5
+    },
+    {
+     "month": "2025-09",
+     "certs": 17
+    },
+    {
+     "month": "2025-10",
+     "certs": 14
+    },
+    {
+     "month": "2025-11",
+     "certs": 11
+    },
+    {
+     "month": "2025-12",
+     "certs": 16
+    },
+    {
+     "month": "2026-01",
+     "certs": 37
+    },
+    {
+     "month": "2026-02",
+     "certs": 12
+    },
+    {
+     "month": "2026-03",
+     "certs": 53
+    },
+    {
+     "month": "2026-04",
+     "certs": 32
+    },
+    {
+     "month": "2026-05",
+     "certs": 40
+    },
+    {
+     "month": "2026-06",
+     "certs": 71
+    },
+    {
+     "month": "2026-07",
+     "certs": 85
+    },
+    {
+     "month": "2026-08",
+     "certs": 58
+    },
+    {
+     "month": "2026-09",
+     "certs": 28
+    },
+    {
+     "month": "2026-10",
+     "certs": 30
+    },
+    {
+     "month": "2026-11",
+     "certs": 39
+    }
+   ]
+  },
+  {
+   "id": "years",
+   "title": "Active certificates by year of validation and module type (cells below 5 folded)",
+   "columns": [
+    {
+     "key": "year",
+     "label": "Year"
+    },
+    {
+     "key": "active",
+     "label": "Active certificates"
+    },
+    {
+     "key": "fifth",
+     "label": "Five years in"
+    },
+    {
+     "key": "software",
+     "label": "Software"
+    },
+    {
+     "key": "hardware",
+     "label": "Hardware"
+    },
+    {
+     "key": "firmware",
+     "label": "Firmware"
+    },
+    {
+     "key": "hybrid",
+     "label": "Hybrid"
+    },
+    {
+     "key": "few",
+     "label": "Fewer than 5"
+    }
+   ],
+   "rows": [
+    {
+     "year": "2022",
+     "active": 6,
+     "fifth": "2027",
+     "software": 0,
+     "hardware": 0,
+     "firmware": 0,
+     "hybrid": 0,
+     "few": 6
+    },
+    {
+     "year": "2023",
+     "active": 6,
+     "fifth": "2028",
+     "software": 0,
+     "hardware": 0,
+     "firmware": 0,
+     "hybrid": 0,
+     "few": 6
+    },
+    {
+     "year": "2024",
+     "active": 113,
+     "fifth": "2029",
+     "software": 39,
+     "hardware": 57,
+     "firmware": 7,
+     "hybrid": 10,
+     "few": 0
+    },
+    {
+     "year": "2025",
+     "active": 161,
+     "fifth": "2030",
+     "software": 83,
+     "hardware": 68,
+     "firmware": 0,
+     "hybrid": 6,
+     "few": 4
+    },
+    {
+     "year": "2026",
+     "active": 490,
+     "fifth": "2031",
+     "software": 254,
+     "hardware": 182,
+     "firmware": 15,
+     "hybrid": 39,
+     "few": 0
+    }
+   ]
+  },
+  {
+   "id": "pace",
+   "title": "The queue against the pace of certificates",
+   "columns": [
+    {
+     "key": "measure",
+     "label": "Measure"
+    },
+    {
+     "key": "value",
+     "label": "Value"
+    }
+   ],
+   "rows": [
+    {
+     "measure": "Active FIPS 140-3 certificates",
+     "value": 776
+    },
+    {
+     "measure": "Validated in the last 12 whole months",
+     "value": 501
+    },
+    {
+     "measure": "Certificates a month, last 12 months",
+     "value": 41.8
+    },
+    {
+     "measure": "Modules in process (NIST total)",
+     "value": 186
+    },
+    {
+     "measure": "Months of queue at that pace",
+     "value": 4.5
+    },
+    {
+     "measure": "Active at levels 3 and 4",
+     "value": 67
+    }
+   ]
+  }
+ ],
+ "markdown": "https://www.nobreachsecurity.com/tools/fips-140-3-certificate-observatory/index.md",
+ "csv": "https://www.nobreachsecurity.com/tools/fips-140-3-certificate-observatory/data.csv"
+}
